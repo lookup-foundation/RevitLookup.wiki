@@ -9,7 +9,3 @@ RevitLookup comes with a wide range of features to make Revit API exploration ea
 * Registry research to explore schemas, services, and updaters
 * Model performance analysis
 * Event Monitor to track all incoming events
-
-# Pages
-
-Extension
