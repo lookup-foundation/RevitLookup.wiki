@@ -1,5 +1,5 @@
 ## General
-* [Home](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
+* [Home](https://github.com/jeremytammik/RevitLookup/wiki)
 
 ## Tools
 * [Search elements](https://github.com/jeremytammik/RevitLookup/wiki/Search-elements)
