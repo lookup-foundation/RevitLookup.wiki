@@ -3,11 +3,6 @@ which simplifies working with the API.
 
 The table below lists the extensions that are available in RevitLookup:
 
-Type
-Extension
-Source
-Description
-
 | Type                                       | Extension         | Source                                                                                            | Description                                               |
 |--------------------------------------------|-------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
 | Autodesk.Revit.DB.Element                  | CanBeMirrored     | [Nice3point.Revit.Extensions](https://github.com/Nice3point/RevitExtensions#element-extensions)   | Determines whether element can be mirrored                |
