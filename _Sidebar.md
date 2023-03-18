@@ -1,5 +1,5 @@
-## General
+### General
 [Home](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
 
-## Utils
+### Utils
 [Extensions](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
