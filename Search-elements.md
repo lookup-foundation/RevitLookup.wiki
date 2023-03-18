@@ -22,3 +22,7 @@ List of available delimiters in priority order:
 * Semicolon
 * Comma
 * Space
+
+An example using different delimiters. The elements `Door, 800x2060` and `Door, 1100x2150` will be found, because the semicolon prevails over the comma:
+
+![image](https://user-images.githubusercontent.com/20504884/226112579-74fda64b-fb44-4c58-97e9-8cf06acc41a4.png)
