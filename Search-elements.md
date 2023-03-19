@@ -1,6 +1,6 @@
 RevitLookup includes a powerful search function that allows users to quickly find specific elements in a project.
 
-The search supports searching by `Name`, `Id`, `UniqeId`, `IfcGUID` and `Type IfcGUID` parameters.
+The search supports searching by `Name`, `Id`, `UniqueId`, `IfcGUID` and `Type IfcGUID` parameters.
 
 ![image](https://user-images.githubusercontent.com/20504884/225869706-7d5e2e4a-1f03-416e-9ad6-a96184b07836.png)
 
