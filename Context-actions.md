@@ -5,13 +5,14 @@ Note: The available actions may vary depending on the version of RevitLookup you
 
 Below is a table of available RevitLookup context menu actions:
 
-| Type                      | Action       | Description                                   |
-|---------------------------|--------------|-----------------------------------------------|
-| All                       | Copy         | Copies the text of the selected line          |
-| All                       | Copy value   | Copies the value of the selected line         |
-| All                       | Help         | Shows the documentation for the selected type |
-| Autodesk.Revit.DB.Element | Show element | Shows and select the element by zoom to fit   |
-| Autodesk.Revit.DB.Solid   | Show solid   | Shows and select the solid by zoom to fit     |
-| Autodesk.Revit.DB.Face    | Show face    | Shows and select the face by zoom to fit      |
-| Autodesk.Revit.DB.Edge    | Show edge    | Shows and select the edge by zoom to fit      |
-| Autodesk.Revit.DB.Curve   | Show curve   | Shows and select the curve by zoom to fit     |
+| Type                      | Action       | Shortcut         | Description                                   |
+|---------------------------|--------------|------------------|-----------------------------------------------|
+| All                       | Copy         | Ctrl + C         | Copies the text of the selected line          |
+| All                       | Copy value   | Ctrl + Shift + C | Copies the value of the selected line         |
+| All                       | Help         | F1               | Shows the documentation for the selected type |
+| Window                    | Refresh      | F5               | Refreshes the object summary page             |
+| Autodesk.Revit.DB.Element | Show element | Alt + F7         | Shows and select the element by zoom to fit   |
+| Autodesk.Revit.DB.Solid   | Show solid   | Alt + F7         | Shows and select the solid by zoom to fit     |
+| Autodesk.Revit.DB.Face    | Show face    | Alt + F7         | Shows and select the face by zoom to fit      |
+| Autodesk.Revit.DB.Edge    | Show edge    | Alt + F7         | Shows and select the edge by zoom to fit      |
+| Autodesk.Revit.DB.Curve   | Show curve   | Alt + F7         | Shows and select the curve by zoom to fit     |
