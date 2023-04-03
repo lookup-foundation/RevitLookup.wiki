@@ -1,4 +1,6 @@
-RevitLookup is a free and open-source plugin for Autodesk Revit that provides a powerful way to explore and interact with the Revit API without using a debugger. RevitLookup allows developers, power users, and anyone interested in Revit programming to examine Revit database elements, parameters, and settings.
+RevitLookup is a free and open-source plugin for Autodesk Revit that provides a powerful way to explore and interact with the Revit API without using a debugger. It helps you easily view Revit element parameters, such as their identifiers, types, parameters, and properties, as well as access low-level model information, such as geometry, graphics, and material data.
+
+RevitLookup is a very useful tool for all Revit users, especially those developing their own plug-ins. It helps you access model information quickly and easily, which reduces the time it takes to analyze and manage your project
 
 # Features
 
