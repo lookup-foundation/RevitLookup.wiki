@@ -3,14 +3,19 @@ improving efficiency.
 
 Note: The available actions may vary depending on the version of RevitLookup you are using.
 
-Below is a table of available RevitLookup context menu actions:
+### Application
+
+| Page                          | Action  | Shortcut | Description               |
+|-------------------------------|---------|----------|---------------------------|
+| Snoop summary / Event Monitor | Refresh | F5       | Refresh all received data |
+
+### Pages
 
 | Type                      | Action       | Shortcut         | Description                                   |
 |---------------------------|--------------|------------------|-----------------------------------------------|
-| All                       | Copy         | Ctrl + C         | Copies the text of the selected line          |
-| All                       | Copy value   | Ctrl + Shift + C | Copies the value of the selected line         |
-| All                       | Help         | F1               | Shows the documentation for the selected type |
-| Window                    | Refresh      | F5               | Refreshes the object summary page             |
+| General                   | Copy         | Ctrl + C         | Copies the text of the selected line          |
+| General                   | Copy value   | Ctrl + Shift + C | Copies the value of the selected line         |
+| General                   | Help         | F1               | Shows the documentation for the selected type |
 | Autodesk.Revit.DB.Element | Show element | Alt + F7         | Shows and select the element by zoom to fit   |
 | Autodesk.Revit.DB.Solid   | Show solid   | Alt + F7         | Shows and select the solid by zoom to fit     |
 | Autodesk.Revit.DB.Face    | Show face    | Alt + F7         | Shows and select the face by zoom to fit      |
