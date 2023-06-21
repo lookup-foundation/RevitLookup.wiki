@@ -5,9 +5,10 @@ Note: The available actions may vary depending on the version of RevitLookup you
 
 ### Application
 
-| Page                          | Action  | Shortcut | Description               |
-|-------------------------------|---------|----------|---------------------------|
-| Snoop summary / Event Monitor | Refresh | F5       | Refresh all received data |
+| Page                          | Action    | Shortcut | Description                   |
+|-------------------------------|-----------|----------|-------------------------------|
+| Snoop summary / Event Monitor | Refresh   | F5       | Refresh all received data     |
+| Snoop summary / Event Monitor | Show time |          | Show members computation time |
 
 ### Pages
 
