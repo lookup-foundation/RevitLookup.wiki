@@ -1,9 +1,10 @@
 RevitLookup releases
 
-Current supported versions 2021-2024
+Current supported versions 2021-2025
 
 | Revit version | Link                                                                  |
 |---------------|-----------------------------------------------------------------------|
+| 2025          | https://github.com/jeremytammik/RevitLookup/releases/latest           |
 | 2024          | https://github.com/jeremytammik/RevitLookup/releases/latest           |
 | 2023          | https://github.com/jeremytammik/RevitLookup/releases/latest           |
 | 2022          | https://github.com/jeremytammik/RevitLookup/releases/latest           |
