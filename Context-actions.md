@@ -1,5 +1,4 @@
-The context menu in RevitLookup provides additional functionality for exploring and manipulating items in the Revit model, and can be a valuable tool for streamlining workflow and
-improving efficiency.
+The context menu in RevitLookup provides additional functionality for exploring and manipulating items in the Revit model, and can be a valuable tool for streamlining workflow and improving efficiency.
 
 Note: The available actions may vary depending on the version of RevitLookup you are using.
 
@@ -9,10 +8,10 @@ Note: The available actions may vary depending on the version of RevitLookup you
 |-------------------------------|-------------------|--------------|---------------------------------|
 | General                       | Close window      | Esc          | Close current window            |
 | General                       | Close windows     | Shift + Esc  | Close all windows               |
-| Snoop summary / Event Monitor | Refresh           | F5           | Refresh all received data       |
-| Snoop summary / Event Monitor | Open in a new tab | Ctrl + Click | Open selected item in a new tab |
+| Summary / Event Monitor       | Refresh           | F5           | Refresh all received data       |
+| Summary / Event Monitor       | Open in a new tab | Ctrl + Click | Open selected item in a new tab |
 
-### Pages
+### Context menu
 
 | Type                        | Action       | Shortcut         | Description                                   |
 |-----------------------------|--------------|------------------|-----------------------------------------------|
