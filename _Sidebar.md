@@ -4,6 +4,7 @@
 
 ## Tools
 * [Search elements](https://github.com/jeremytammik/RevitLookup/wiki/Search-elements)
+* [Visualization](https://github.com/jeremytammik/RevitLookup/wiki/Visualization)
 
 ## Utils
 * [Extensions](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
