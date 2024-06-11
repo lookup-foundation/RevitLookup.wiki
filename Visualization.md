@@ -56,12 +56,12 @@ This feature enables users to:
 
 ![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/dc3ce6e3-25a3-496d-a014-84d5df43d2dc)
 
-| Setting           | Description                                                           |
-|-------------------|-----------------------------------------------------------------------|
-| Faces             | Shows the solid faces                                                 |
-| Transparency      | Adjusts the face scale to enhance the 3D appearance for small objects |
-| Scale             | Sets the solid scale                                                  |
-| Edges             | Shows the solid edges                                                 |
+| Setting      | Description                                                            |
+|--------------|------------------------------------------------------------------------|
+| Faces        | Shows the solid faces                                                  |
+| Transparency | Sets the face surface transparency                                     |
+| Scale        | Adjusts the solid scale to enhance the 3D appearance for small objects |
+| Edges        | Shows the solid edges                                                  |
 
 The **wireframe** display mode is best suited for this type of geometry. 
 However, if you need to completely isolate the Revit geometry from the visualised geometry, temporarily **hide** the element being explored.
