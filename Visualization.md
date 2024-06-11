@@ -54,16 +54,14 @@ This feature enables users to:
 - Analyze the geometric boundaries and surfaces of solids.
 - Inspect the internal and external structure of complex solid forms.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/feacdb95-e5ea-43d0-9aef-b6a1f5116b37)
+![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/dc3ce6e3-25a3-496d-a014-84d5df43d2dc)
 
-| Setting           | Description                                                                             |
-|-------------------|-----------------------------------------------------------------------------------------|
-| Faces             | Shows the solid faces                                                                   |
-| Transparency      | Sets the face surface transparency                                                      |
-| Edges             | Shows the solid edges                                                                   |
-| Cage Surface      | Shows a cage around the solid, simplifying the representation of the solid's boundaries |
-| Cage Size         | Adjusts the size of the cage                                                            |
-| Cage Transparency | Sets the cage surface transparency                                                      |
+| Setting           | Description                                                           |
+|-------------------|-----------------------------------------------------------------------|
+| Faces             | Shows the solid faces                                                 |
+| Transparency      | Adjusts the face scale to enhance the 3D appearance for small objects |
+| Scale             | Sets the solid scale                                                  |
+| Edges             | Shows the solid edges                                                 |
 
 The **wireframe** display mode is best suited for this type of geometry. 
 However, if you need to completely isolate the Revit geometry from the visualised geometry, temporarily **hide** the element being explored.
