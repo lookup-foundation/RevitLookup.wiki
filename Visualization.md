@@ -5,6 +5,8 @@ Visualization available in the context menu for each object:
 
 ![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/521a8f6a-ac4a-4c41-92d8-8e5655991c55)
 
+Please note that the geometry is not updated when the element is updated. If you change the object properties to display the new geometry, retrieve it again
+
 ## Mesh visualization
 
 The Mesh Visualization feature emphasizes the detailed structure of a mesh, providing insights into its geometric composition.
