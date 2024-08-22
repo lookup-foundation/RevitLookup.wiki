@@ -17,5 +17,5 @@ RevitLookup comes with a wide range of features to make Revit API exploration ea
 Internet has many tutorials - try the following search results and choose a tutorial you like:
 
 * [DuckDuckGo - How to use Revit lookup](https://duckduckgo.com/?q=how+to+use+revit+lookup&t=h_)
-* [Google - How to use Revit lookup](https://www.google.com/search?q=how+to+use+revit+lookup&oq=how+to+use+revit+lookup&aqs=chrome..69i57.3649j0j7&sourceid=chrome&ie=UTF-8) 
+* [Google - How to use Revit lookup](https://www.google.com/search?q=how+to+use+revit+lookup) 
 
