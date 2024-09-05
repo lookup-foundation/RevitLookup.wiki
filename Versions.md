@@ -1,6 +1,6 @@
-RevitLookup releases.
+### RevitLookup releases
 
-Current supported versions 2021-2025.
+Current supported Revit versions: 2021-2025.
 
 | Revit version | Link                                                                  |
 |---------------|-----------------------------------------------------------------------|
