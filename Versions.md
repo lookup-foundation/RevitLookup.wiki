@@ -1,6 +1,6 @@
-RevitLookup releases
+RevitLookup releases.
 
-Current supported versions 2021-2025
+Current supported versions 2021-2025.
 
 | Revit version | Link                                                                  |
 |---------------|-----------------------------------------------------------------------|
@@ -15,6 +15,10 @@ Current supported versions 2021-2025
 | 2017          | https://github.com/jeremytammik/RevitLookup/releases/tag/2023.1.0-EOL |
 | 2016          | https://github.com/jeremytammik/RevitLookup/releases/tag/2023.1.0-EOL |
 | 2015          | https://github.com/jeremytammik/RevitLookup/releases/tag/2023.1.0-EOL |
+
+RevitLookup must be installed for each Revit version separately.
+
+The compatible Revit version is specified in the installer name, e.g. `RevitLookup-2020.3.8-MultiUser.msi` is only compatible with `Revit 2020`.
 
 ### Note
 
