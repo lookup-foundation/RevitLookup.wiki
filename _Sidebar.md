@@ -5,6 +5,7 @@
 ## Tools
 * [Search elements](https://github.com/jeremytammik/RevitLookup/wiki/Search-elements)
 * [Visualization](https://github.com/jeremytammik/RevitLookup/wiki/Visualization)
+* [Revit.ini file editor](https://github.com/jeremytammik/RevitLookup/wiki/Revit.ini-File-Editor)
 
 ## Utils
 * [Extensions](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
