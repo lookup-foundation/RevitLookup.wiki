@@ -6,7 +6,7 @@ The **Revit.ini File Editor** provides a simple and efficient way to manage thes
 
 ## Managing Entries
 
-**The **Revit.ini File Editor** allows you to add new settings or update existing ones within the **Revit.ini** file.
+The **Revit.ini File Editor** allows you to add new settings or update existing ones within the **Revit.ini** file.
 
 To add or update an entry:**
 
