@@ -8,7 +8,7 @@ The **Revit.ini File Editor** provides a simple and efficient way to manage thes
 
 The **Revit.ini File Editor** allows you to add new settings or update existing ones within the **Revit.ini** file.
 
-To add or update an entry:**
+To add or update an entry:
 
 - **Select an existing entry** to update it, or click **New Entry** at the top to create a new one.
 - **Enter the Category:** Specify the section where the setting belongs (e.g., `UserInterface`, `Snapping`).
