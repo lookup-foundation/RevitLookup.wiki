@@ -1,12 +1,12 @@
-The **Revit.ini** file is a key configuration file in Revit that stores settings related to user preferences, system behavior, and project defaults. 
+The **Revit.ini** is a configuration file in Revit that stores settings related to user preferences, system behavior, and project defaults. 
 
-The **Revit.ini File Editor** provides a simple and efficient way to manage these settings without the need for manual editing. With this tool, users can quickly adjust Revit’s configurations to match project needs or personal preferences, making it an essential utility for both professionals and teams working with Revit.
+The **Revit.ini File Editor** provides a simple way to manage these settings without manual editing.
 
 ![изображение](https://github.com/user-attachments/assets/701a0a97-1906-419d-950b-b70f9b852966)
 
 ## Managing Entries
 
-**The **Revit.ini File Editor** allows you to add new settings or update existing ones within the **Revit.ini** file.
+The **Revit.ini File Editor** allows you to add new settings or update existing ones within the **Revit.ini** file.
 
 To add or update an entry:**
 
