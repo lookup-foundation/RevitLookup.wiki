@@ -18,7 +18,6 @@ including the root objects **Application**, **Document**, **UIApplication**, as 
 <br/>
 <br/>
 <br/>
-<br/>
 
 ### Event Monitor
 
@@ -27,7 +26,6 @@ including the root objects **Application**, **Document**, **UIApplication**, as 
 Event Monitor collects and analyses most of the events that occur in the Revit API.
 These can be both application-wide and project-wide events.
 Monitoring only works when the tool is open, for performance reasons.
-<br/>
 <br/>
 <br/>
 <br/>
@@ -51,7 +49,6 @@ RevitLookup supports all commonly used geometry primitives, and supports multi-v
 <br/>
 <br/>
 <br/>
-<br/>
 
 ### Revit Units
 
@@ -61,7 +58,6 @@ RevitLookup provides an analysis of all commonly used Revit enumerations and uni
 Built-in parameters, Built-in categories, Forge units are all available out of the box,
 and in the context menu you can also go to [Member Explorer](https://github.com/jeremytammik/RevitLookup/wiki/Member-Explorer)
 to explore the properties and methods of these units.
-<br/>
 <br/>
 <br/>
 <br/>
@@ -79,7 +75,6 @@ Search supports complex queries, search for multiple elements at once, search by
 <br/>
 <br/>
 <br/>
-<br/>
 
 ### Revit.ini File editor
 
@@ -87,7 +82,6 @@ Search supports complex queries, search for multiple elements at once, search by
 
 [Revit.ini File editor](https://github.com/jeremytammik/RevitLookup/wiki/Revit.ini-File-Editor) provides a simple way to manage Revit settings without a manual editing Revit.ini file.
 Revit.ini is quite complicated to configure, and not all Revit configuration can be found in the official documentation. Editor will provide all available properties that are possible.
-<br/>
 <br/>
 <br/>
 <br/>
