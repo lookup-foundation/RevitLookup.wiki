@@ -1,14 +1,15 @@
-## Installation
+## Shipped utilities
 
-* [Versions](https://github.com/jeremytammik/RevitLookup/wiki/Versions)
+* [Members Explorer](https://github.com/jeremytammik/RevitLookup/wiki/Member-Explorer)
+* [Search Elements](https://github.com/jeremytammik/RevitLookup/wiki/Search-Elements)
+* [Visualization](https://github.com/jeremytammik/RevitLookup/wiki/Visualization)
+* [Revit.ini file editor](https://github.com/jeremytammik/RevitLookup/wiki/Revit.ini-File-Editor)
 
 ## User interface
 
-* [Keyboard shortcuts](https://github.com/jeremytammik/RevitLookup/wiki/Keyboard-shortcuts.md)
-
-## Shipped utilities
-
-* [Search elements](https://github.com/jeremytammik/RevitLookup/wiki/Search-elements)
-* [Visualization](https://github.com/jeremytammik/RevitLookup/wiki/Visualization)
+* [Keyboard Shortcuts](https://github.com/jeremytammik/RevitLookup/wiki/Keyboard-Shortcuts.md)
 * [Extensions](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
-* [Revit.ini file editor](https://github.com/jeremytammik/RevitLookup/wiki/Revit.ini-File-Editor)
+
+## Installation
+
+* [Versions](https://github.com/jeremytammik/RevitLookup/wiki/Versions)

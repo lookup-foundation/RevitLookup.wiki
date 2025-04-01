@@ -1,21 +1,27 @@
 ## Revit shortcuts
 
-| Action          | Shortcut | Description                      |
-|-----------------|----------|----------------------------------|
-| Snoop selection | SS       | Open the RevitLookup window and  |
+Global shortcuts work at Revit level, you can override it in the settings.
+
+| Action          | Shortcut | Description                                               |
+|-----------------|----------|-----------------------------------------------------------|
+| Snoop selection | SS       | Open the RevitLookup window and analyze selected elements |
 
 ## RevitLookup shortcuts
 
-| Context       | Action            | Shortcut     | Description                      |
+These shortcuts only work within the RevitLookup window and only in the specified scope.
+
+| Scope         | Action            | Shortcut     | Description                      |
 |---------------|-------------------|--------------|----------------------------------|
-| Everywhere    | Close window      | Esc          | Close current RevitLookup window |
-| Everywhere    | Close windows     | Shift + Esc  | Close all RevitLookup windows    |
+| Global        | Close window      | Esc          | Close current RevitLookup window |
+| Global        | Close windows     | Shift + Esc  | Close all RevitLookup windows    |
 | Summary       | Refresh           | F5           | Refresh all members data         |
 | Summary       | Open in a new tab | Ctrl + Click | Open selected item in a new tab  |
 | Event Monitor | Refresh           | F5           | Refresh all members data         |
 | Event Monitor | Open in a new tab | Ctrl + Click | Open selected item in a new tab  |
 
 ### Context menu shortcuts
+
+Context menus are available for most tables in RevitLookup, and you can invoke some commands both with shortcuts for the highlighted row, and in the right-click context menu.
 
 | Item type | Action        | Shortcut         | Description                                   |
 |-----------|---------------|------------------|-----------------------------------------------|
@@ -41,15 +47,13 @@
 | Solid     | Visualize     | F8               | Visualize geometry                            |
 | Reference | Select        | F6               | Select the reference in model                 |
 
-## User interface
-
 All actions available via keyboard shortcuts can also be accessed through the RevitLookup user interface.
 
 Objects tree menu:
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/069424c2-feb2-4be4-b221-c7a781afc320)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/069424c2-feb2-4be4-b221-c7a781afc320)
 
 Member context menu:
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/06477b2b-ff03-4ada-815e-80781da0e5e0)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/06477b2b-ff03-4ada-815e-80781da0e5e0)
 
 Members grid menu:
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/1cd56f53-c896-4dbf-968b-9032ded75d93)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/1cd56f53-c896-4dbf-968b-9032ded75d93)

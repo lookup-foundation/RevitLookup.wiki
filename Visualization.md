@@ -3,7 +3,7 @@ Whether you are dealing with simple shapes or intricate structures, having the a
 
 Visualization available in the context menu for each object:
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/521a8f6a-ac4a-4c41-92d8-8e5655991c55)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/521a8f6a-ac4a-4c41-92d8-8e5655991c55)
 
 > [!IMPORTANT]  
 > The geometry is not updated when the element is updated. If you change the object properties to display the new geometry, retrieve it again
@@ -18,7 +18,7 @@ This feature enables to:
 - Understand the distribution and vertices organization.
 - Analyze the mesh orientation faces through normal vectors.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/84cd42fe-5248-4c13-8f30-0869396ad3b8)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/84cd42fe-5248-4c13-8f30-0869396ad3b8)
 
 | Setting       | Description                                                                                    |
 |---------------|------------------------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@ This feature enables users to:
 - Inspect the detailed structure of a face within the model.
 - Visualize the orientation and normal vector of a face.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/15ba15da-325e-499f-935e-fa5cc9b71390)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/15ba15da-325e-499f-935e-fa5cc9b71390)
 
 | Setting       | Description                                                                                    |
 |---------------|------------------------------------------------------------------------------------------------|
@@ -57,7 +57,7 @@ This feature enables users to:
 - Analyze the geometric boundaries and surfaces of solids.
 - Inspect the internal and external structure of complex solid forms.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/dc3ce6e3-25a3-496d-a014-84d5df43d2dc)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/dc3ce6e3-25a3-496d-a014-84d5df43d2dc)
 
 | Setting      | Description                                                            |
 |--------------|------------------------------------------------------------------------|
@@ -80,7 +80,7 @@ This feature enables users to:
 - Visualize the curve segments directions.
 - Analyze the curvature and continuity of lines, arcs, and splines.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/d08b0bf3-0622-4f49-b999-4365a0955129)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/d08b0bf3-0622-4f49-b999-4365a0955129)
 
 | Setting      | Description                                                               |
 |--------------|---------------------------------------------------------------------------|
@@ -100,7 +100,7 @@ This feature enables users to:
 - Analyze the connectivity and topology of edges.
 - Visualize the edge segments directions.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/30291e03-8eb8-4de2-a54f-0c288ee4dcb2)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/30291e03-8eb8-4de2-a54f-0c288ee4dcb2)
 
 | Setting      | Description                                                              |
 |--------------|--------------------------------------------------------------------------|
@@ -119,7 +119,7 @@ This feature enables users to:
 - Analyze the dimensions and proportions of the bounding box.
 - Inspect how objects fit within the defined space constraints.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/f800a552-86df-4554-8d5b-c53561720f0d)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/f800a552-86df-4554-8d5b-c53561720f0d)
 
 | Setting      | Description                                                                        |
 |--------------|------------------------------------------------------------------------------------|
@@ -138,7 +138,7 @@ This feature enables users to:
 - Visualize the position of points in the 3D space.
 - Inspect the relationships between different coordinates in the model.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/72b3f7cb-279c-4465-9cff-7918e0aaf37c)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/72b3f7cb-279c-4465-9cff-7918e0aaf37c)
 
 | Setting | Description                                                                                 |
 |---------|---------------------------------------------------------------------------------------------|
@@ -157,10 +157,10 @@ The fine-tuning control lets you change the color's HSV, RGB, and HEX values.
 
 To choose a similar color, select one of the segments on the left and right edges of the color bar.
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/5bfc8d4f-3583-4fed-b990-84f97f2e4196)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/5bfc8d4f-3583-4fed-b990-84f97f2e4196)
 
 ## Settings
 
 Settings are saved between sessions. To completely reset to default values, open the settings and perform a reset
 
-![изображение](https://github.com/jeremytammik/RevitLookup/assets/20504884/09934326-2f51-4dd4-a7f2-77bfd1196665)
+![image](https://github.com/jeremytammik/RevitLookup/assets/20504884/09934326-2f51-4dd4-a7f2-77bfd1196665)
