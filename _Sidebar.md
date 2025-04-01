@@ -7,7 +7,7 @@
 
 ## User interface
 
-* [Keyboard Shortcuts](https://github.com/jeremytammik/RevitLookup/wiki/Keyboard-Shortcuts.md)
+* [Keyboard Shortcuts](https://github.com/jeremytammik/RevitLookup/wiki/Keyboard-Shortcuts)
 * [Extensions](https://github.com/jeremytammik/RevitLookup/wiki/Extensions)
 
 ## Installation
