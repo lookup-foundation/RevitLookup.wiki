@@ -1,1 +1,1 @@
-[Go back to the home page](https://github.com/RevitLookup/RevitLookup/wiki)
+[Go back to the home page](https://github.com/jeremytammik/RevitLookup/wiki)
