@@ -1,15 +1,15 @@
 ## Shipped utilities
 
-* [Members Explorer](https://github.com/LookupEngine/RevitLookup/wiki/Member-Explorer)
-* [Search Elements](https://github.com/LookupEngine/RevitLookup/wiki/Search-Elements)
-* [Visualization](https://github.com/LookupEngine/RevitLookup/wiki/Visualization)
-* [Revit.ini file editor](https://github.com/LookupEngine/RevitLookup/wiki/Revit.ini-File-Editor)
+* [Members Explorer](https://github.com/RevitLookup/RevitLookup/wiki/Member-Explorer)
+* [Search Elements](https://github.com/RevitLookup/RevitLookup/wiki/Search-Elements)
+* [Visualization](https://github.com/RevitLookup/RevitLookup/wiki/Visualization)
+* [Revit.ini file editor](https://github.com/RevitLookup/RevitLookup/wiki/Revit.ini-File-Editor)
 
 ## User interface
 
-* [Keyboard Shortcuts](https://github.com/LookupEngine/RevitLookup/wiki/Keyboard-Shortcuts)
-* [Extensions](https://github.com/LookupEngine/RevitLookup/wiki/Extensions)
+* [Keyboard Shortcuts](https://github.com/RevitLookup/RevitLookup/wiki/Keyboard-Shortcuts)
+* [Extensions](https://github.com/RevitLookup/RevitLookup/wiki/Extensions)
 
 ## Installation
 
-* [Versions](https://github.com/LookupEngine/RevitLookup/wiki/Versions)
+* [Versions](https://github.com/RevitLookup/RevitLookup/wiki/Versions)

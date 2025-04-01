@@ -4,18 +4,18 @@ Current supported Revit versions: 2021-2026.
 
 | Revit version | Link                                                                  |
 |---------------|-----------------------------------------------------------------------|
-| 2026          | https://github.com/LookupEngine/RevitLookup/releases/latest           |
-| 2025          | https://github.com/LookupEngine/RevitLookup/releases/latest           |
-| 2024          | https://github.com/LookupEngine/RevitLookup/releases/latest           |
-| 2023          | https://github.com/LookupEngine/RevitLookup/releases/latest           |
-| 2022          | https://github.com/LookupEngine/RevitLookup/releases/latest           |
-| 2021          | https://github.com/LookupEngine/RevitLookup/releases/latest           |
-| 2020          | https://github.com/LookupEngine/RevitLookup/releases/tag/2023.1.0-EOL |
-| 2019          | https://github.com/LookupEngine/RevitLookup/releases/tag/2023.1.0-EOL |
-| 2018          | https://github.com/LookupEngine/RevitLookup/releases/tag/2023.1.0-EOL |
-| 2017          | https://github.com/LookupEngine/RevitLookup/releases/tag/2023.1.0-EOL |
-| 2016          | https://github.com/LookupEngine/RevitLookup/releases/tag/2023.1.0-EOL |
-| 2015          | https://github.com/LookupEngine/RevitLookup/releases/tag/2023.1.0-EOL |
+| 2026          | https://github.com/RevitLookup/RevitLookup/releases/latest           |
+| 2025          | https://github.com/RevitLookup/RevitLookup/releases/latest           |
+| 2024          | https://github.com/RevitLookup/RevitLookup/releases/latest           |
+| 2023          | https://github.com/RevitLookup/RevitLookup/releases/latest           |
+| 2022          | https://github.com/RevitLookup/RevitLookup/releases/latest           |
+| 2021          | https://github.com/RevitLookup/RevitLookup/releases/latest           |
+| 2020          | https://github.com/RevitLookup/RevitLookup/releases/tag/2023.1.0-EOL |
+| 2019          | https://github.com/RevitLookup/RevitLookup/releases/tag/2023.1.0-EOL |
+| 2018          | https://github.com/RevitLookup/RevitLookup/releases/tag/2023.1.0-EOL |
+| 2017          | https://github.com/RevitLookup/RevitLookup/releases/tag/2023.1.0-EOL |
+| 2016          | https://github.com/RevitLookup/RevitLookup/releases/tag/2023.1.0-EOL |
+| 2015          | https://github.com/RevitLookup/RevitLookup/releases/tag/2023.1.0-EOL |
 
 > [!NOTE]  
 > - Single-user installation is for one user only and does not require administrator rights.
@@ -30,5 +30,5 @@ RevitLookup is also available as an AppBundle, to install the Bundle with all av
 use the [AppBundle](https://www.nuget.org/packages/ricaun.AppBundleTool) tool:
 
 ```shell
-AppBundleTool -a https://github.com/LookupEngine/RevitLookup/releases/latest/download/RevitLookup.bundle.zip -i
+AppBundleTool -a https://github.com/RevitLookup/RevitLookup/releases/latest/download/RevitLookup.bundle.zip -i
 ```
