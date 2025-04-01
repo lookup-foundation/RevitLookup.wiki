@@ -23,6 +23,7 @@ Current supported Revit versions: 2021-2026.
 
 > [!IMPORTANT]  
 > RevitLookup must be installed for each Revit version separately.
+> 
 > The compatible Revit version is specified in the installer name, e.g. **RevitLookup-2020.0.0-SingleUser.msi** is only compatible with **Revit 2020**.
 
 RevitLookup is also available as an AppBundle, to install the Bundle with all available versions in the release,
