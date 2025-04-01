@@ -14,7 +14,7 @@ time it takes to analyze and manage your project.
 [Member Explorer](https://github.com/LookupEngine/RevitLookup/wiki/Member-Explorer) explores properties, methods, events of any Revit object in Runtime.
 Values are evaluated on the fly, speeding up debugging, plugin development, or family modeling.
 RevitLookup provides a pretty large set of objects to explore,
-including the root objects **Application**, **Document**, **UIApplication**, as well as niche objects like **Services**, **Updaters**, and **Performance Issues**.
+including the root objects Application, Document, UIApplication, as well as niche objects like Services, Updaters, and Performance Issues.
 <br/>
 <br/>
 <br/>
