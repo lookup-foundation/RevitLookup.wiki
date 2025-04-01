@@ -117,7 +117,7 @@ The CurveLoop Visualization feature focuses on visualizing a collection of curve
 - Analyze the connectivity and topology of the curves within the loop.
 - Visualize the direction and continuity of the curve segments.
 
-![image](https://github.com/user-attachments/assets/63ec8321-dd93-492a-854c-d69990aacde9)
+![image](https://github.com/user-attachments/assets/85f3aa48-f6d6-4d80-8148-f7532af8f8a5)
 
 | Setting      | Description                                                                |
 |--------------|----------------------------------------------------------------------------|
