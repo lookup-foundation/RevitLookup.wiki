@@ -110,6 +110,23 @@ This feature enables users to:
 | Polyline     | Shows the polyline approximation of the edge                             |
 | Direction    | Shows the edge segments directions                                       |
 
+## CurveLoop visualization
+
+The CurveLoop Visualization feature focuses on visualizing a collection of curves, known as a CurveLoop. A CurveLoop is an array of curves that define a closed loop in the geometry. This feature enables users to:
+
+- Analyze the connectivity and topology of the curves within the loop.
+- Visualize the direction and continuity of the curve segments.
+
+![image](https://github.com/user-attachments/assets/0d1f561c-ff53-4e41-8f77-3f85eb4f2f4)
+
+| Setting      | Description                                                                |
+|--------------|----------------------------------------------------------------------------|
+| Surface      | Shows the surface along the curve loop path                                |
+| Diameter     | Adjusts the diameter of the curves visualization, enhancing its visibility |
+| Transparency | Adjusts the transparency level of the curves surface                       |
+| Curve Loop   | Shows the curves of the curve loop                                         |
+| Direction    | Shows the curve segments directions within the loop                        | 
+
 ## Bounding box visualization
 
 The Bounding Box Visualization feature represents the minimal box aligned with the cardinal axes that entirely encloses a geometric object. 
