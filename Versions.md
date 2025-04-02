@@ -30,5 +30,5 @@ RevitLookup is also available as an AppBundle, to install the Bundle with all av
 use the [AppBundle](https://www.nuget.org/packages/ricaun.AppBundleTool) tool:
 
 ```shell
-AppBundleTool -a https://github.com/lookup-foundation/RevitLookup/releases/latest/download/RevitLookup.bundle.zip -i
+AppBundleTool -a https://github.com/lookup-foundation/RevitLookup/releases/latest/download/RevitLookup.zip -i
 ```
