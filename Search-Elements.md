@@ -18,10 +18,10 @@ You can search for multiple values at once. If you use different delimiters betw
 
 List of available delimiters in priority order:
 
-* Tab
-* Semicolon
-* Comma
-* Space
+*   Tab
+*   Semicolon
+*   Comma
+*   Space
 
 An example using different delimiters. The elements `Door, 800x2060` and `Door, 1100x2150` will be found, because the semicolon prevails over the comma:
 

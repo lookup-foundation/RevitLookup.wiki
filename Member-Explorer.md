@@ -22,8 +22,9 @@ For example, the `Id` row in the `Element` group corresponds to the `Id` propert
 ## Value Representation
 
 RevitLookup uses special notations for values representation:
-- `<null>` indicates a null reference
-- `<empty>` indicates an empty string
+
+*   `<null>` indicates a null reference
+*   `<empty>` indicates an empty string
 
 ## Visual Representation
 
@@ -45,7 +46,7 @@ These cases are marked with the `Variants<T>` type and represent a list of possi
 You may notice that some members are highlighted in color, indicating they contain complex objects or collections of objects.
 Click on these rows to open a new window for further analysis of these objects.
 
-![Revit_8U7PLsALiY](https://github.com/user-attachments/assets/ebb50de2-7d59-4a06-a6cd-2860a86b3c4c)
+![Revit\_8U7PLsALiY](https://github.com/user-attachments/assets/ebb50de2-7d59-4a06-a6cd-2860a86b3c4c)
 
 ### Multi-Window Analysis
 
