@@ -26,11 +26,38 @@ Current supported Revit versions: 2021-2027.
 > \[!IMPORTANT]\
 > RevitLookup must be installed for each Revit version separately.
 >
-> The compatible Revit version is specified in the installer name, e.g. **RevitLookup-2020.0.0-SingleUser.msi** is only compatible with **Revit 2020**.
+> The compatible Revit version is specified in the installer name, e.g. **RevitLookup-2025.0.0-SingleUser.msi** is only compatible with **Revit 2025**.
 
-RevitLookup is also available as an AppBundle, to install the Bundle with all available versions in the release,
-use the [AppBundle](https://www.nuget.org/packages/ricaun.AppBundleTool) tool:
+### Installation
 
-```shell
+#### WinGet (recommended)
+
+Install RevitLookup for a single Revit version:
+
+```ps1
+winget install LookupFoundation.RevitLookup.2025
+```
+
+Install RevitLookup for every supported Revit version at once using a [WinGet Configuration](https://learn.microsoft.com/en-us/windows/package-manager/configuration/):
+
+```ps1
+winget configure -f https://raw.githubusercontent.com/lookup-foundation/RevitLookup/main/.config/winget/configuration.winget --accept-configuration-agreements
+```
+
+Uninstall every RevitLookup version:
+
+```ps1
+winget configure -f https://raw.githubusercontent.com/lookup-foundation/RevitLookup/main/.config/winget/configuration-uninstall.winget --accept-configuration-agreements
+```
+
+#### AppBundle
+
+Install the bundle with every available Revit version using the [AppBundle](https://www.nuget.org/packages/ricaun.AppBundleTool) tool:
+
+```ps1
 AppBundleTool -a https://github.com/lookup-foundation/RevitLookup/releases/latest/download/RevitLookup.bundle.zip -i
 ```
+
+#### Manual
+
+Download the appropriate `.msi` for your Revit version from the [latest GitHub release](https://github.com/lookup-foundation/RevitLookup/releases/latest) and run it.
